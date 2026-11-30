@@ -1,2 +1,87 @@
-# bao-tri-qr-public
-Bảo Trì QR (vn.baotriqr.app) – Ứng dụng Android Offline-first quản lý kiểm tra &amp; bảo trì thiết bị nhà máy bằng mã QR, checklist ngưỡng đo, in tem nhiệt Bluetooth ESC/POS &amp; xuất PDF gửi Zalo. Website: https://baotriqr.com
+<p align="center">
+  <img src="assets/feature_graphic_1024x500.png" alt="Bảo Trì QR – Ứng dụng Android quản lý bảo trì thiết bị nhà máy bằng mã QR" width="100%" />
+</p>
+
+<h1 align="center">Bảo Trì QR (`vn.baotriqr.app`)</h1>
+
+<p align="center">
+  <strong>Ứng dụng Android Offline-first quản lý kiểm tra &amp; bảo trì thiết bị nhà máy bằng mã QR dành cho kỹ thuật viên, tổ cơ điện và doanh nghiệp sản xuất Việt Nam.</strong>
+</p>
+
+<p align="center">
+  <a href="https://baotriqr.com/">
+    <img src="https://img.shields.io/badge/Website-baotriqr.com-0E3A4C" alt="Website baotriqr.com" />
+  </a>
+  <a href="https://play.google.com/apps/testing/vn.baotriqr.app">
+    <img src="https://img.shields.io/badge/Google%20Play-Closed%20Testing%20v1.1.1-F59E0B?logo=googleplay&logoColor=white" alt="Google Play Closed Testing" />
+  </a>
+  <a href="https://baotriqr.com/tai-app/">
+    <img src="https://img.shields.io/badge/Android-T%E1%BA%A3i%20APK-16A34A?logo=android&logoColor=white" alt="Tải APK Android" />
+  </a>
+</p>
+
+> Đây là trang thông tin công khai, hỗ trợ kỹ thuật &amp; góp ý (Issues) chính thức của **Bảo Trì QR**.  
+> Trang chủ &amp; tài liệu hướng dẫn đầy đủ: **[https://baotriqr.com](https://baotriqr.com/)**
+
+---
+
+## Cài đặt &amp; Trải nghiệm
+
+### 1. Cài từ Google Play (Closed Testing — Tặng 1 năm Xưởng Pro)
+1. Tham gia nhóm Tester bằng Gmail CH Play: **[groups.google.com/g/baotriqr-testers](https://groups.google.com/g/baotriqr-testers)**
+2. Nhận quyền thử nghiệm: **[play.google.com/apps/testing/vn.baotriqr.app](https://play.google.com/apps/testing/vn.baotriqr.app)** → **Trở thành người thử nghiệm**
+3. Cài đặt trực tiếp trên **[Google Play Store](https://play.google.com/store/apps/details?id=vn.baotriqr.app)**
+
+Xem ưu đãi 1 năm Xưởng Pro miễn phí cho Tester tại: **[baotriqr.com/dang-ky-tester/](https://baotriqr.com/dang-ky-tester/)**
+
+### 2. Tải trực tiếp file APK chính thức (Offline 100%)
+- Trang tải APK kèm mã kiểm tra SHA-256: **[baotriqr.com/tai-app/](https://baotriqr.com/tai-app/)**
+
+---
+
+## Ảnh chụp màn hình thực tế
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/screenshots/screen_1_dashboard.png" width="160" alt="Tổng quan" /><br/><sub><b>1. Tổng quan</b></sub></td>
+    <td align="center"><img src="assets/screenshots/screen_2_equipment_detail.png" width="160" alt="Thiết bị &amp; QR" /><br/><sub><b>2. Chi tiết &amp; QR</b></sub></td>
+    <td align="center"><img src="assets/screenshots/screen_3_inspection_form.png" width="160" alt="Cảnh báo vượt ngưỡng" /><br/><sub><b>3. Cảnh báo vượt ngưỡng</b></sub></td>
+    <td align="center"><img src="assets/screenshots/screen_4_inspection_detail.png" width="160" alt="Phiếu PDF Zalo" /><br/><sub><b>4. Phiếu &amp; PDF Zalo</b></sub></td>
+    <td align="center"><img src="assets/screenshots/screen_5_issue_closed.png" width="160" alt="Đóng bất thường" /><br/><sub><b>5. Đóng bất thường</b></sub></td>
+  </tr>
+</table>
+
+---
+
+## Tính năng nổi bật (v1.1.1)
+
+- **100% Offline-first:** Hoạt động mượt trong xưởng không có Wi-Fi/4G, dữ liệu lưu cục bộ an toàn trên điện thoại.
+- **Quét QR gốc Android có đèn pin:** Quét nhanh trong xưởng thiếu sáng, mở đúng thiết bị &amp; mẫu checklist tương ứng.
+- **Checklist có phiên bản &amp; ngưỡng Min–Max:** Hỗ trợ Đạt/Không đạt, Số đo có ngưỡng cảnh báo đỏ tức thì và Văn bản; tự động sinh mục **Bất thường** khi vượt ngưỡng.
+- **Ảnh đối chứng tự đóng dấu (Watermark):** Tự động đóng dấu `Mã máy | DD/MM/YYYY HH:mm` chống gian lận báo cáo.
+- **In tem QR trực tiếp qua máy in nhiệt Bluetooth (ESC/POS):** Hỗ trợ khổ 58mm/80mm (Xprinter, Rongta, PT-210...), in đơn lẻ hoặc hàng loạt, Wi-Fi/LAN (`IP:9100`) và in PDF khổ A4 (12 tem/trang).
+- **Xuất phiếu PDF tiếng Việt &amp; gửi Zalo 1 chạm:** Kèm chữ ký điện tử (E-Signature) và ảnh đối chứng trước/sau sửa chữa.
+- **Gói Xưởng Pro &amp; Web Dashboard ([baotriqr.com/quan-ly/](https://baotriqr.com/quan-ly/)):** Đồng bộ Cloud đa thiết bị, phân quyền Quản đốc / Kỹ thuật viên, kho vật tư thay thế, phân công sự cố, cảnh báo Telegram và xuất báo cáo Excel (Audit/ISO).
+
+---
+
+## Tài nguyên &amp; Liên kết chính thức
+
+| Mục | Liên kết |
+| :--- | :--- |
+| **Trang chủ** | https://baotriqr.com/ |
+| **Tải App Android (APK)** | https://baotriqr.com/tai-app/ |
+| **Web Dashboard Quản lý** | https://baotriqr.com/quan-ly/ |
+| **Thư viện Checklist &amp; Hướng dẫn CMMS** | https://baotriqr.com/huong-dan/ |
+| **Bộ mẫu Checklist Excel miễn phí** | https://baotriqr.com/mau-checklist-bao-tri-thiet-bi/ |
+| **Đăng ký Tester CH Play (Tặng Pro)** | https://baotriqr.com/dang-ky-tester/ |
+| **Chính sách bảo mật** | https://baotriqr.com/privacy-policy/ |
+| **Yêu cầu xóa tài khoản &amp; dữ liệu** | https://baotriqr.com/xoa-tai-khoan/ |
+
+---
+
+## Báo lỗi, Góp ý &amp; Hỗ trợ
+
+- **Báo lỗi / Đề xuất tính năng:** Mở trực tiếp một [GitHub Issue tại đây](https://github.com/quocanh38/bao-tri-qr-public/issues).
+- **Zalo hỗ trợ trực tiếp tác giả (Nguyễn Quốc Anh):** [0937 788 898](https://zalo.me/0937788898)
+- **LinkedIn:** [linkedin.com/in/quocanh38](https://www.linkedin.com/in/quocanh38)
