@@ -70,11 +70,14 @@ Xem ưu đãi 1 năm Xưởng Pro miễn phí cho Tester tại: **[baotriqr.com/
 | Mục | Liên kết |
 | :--- | :--- |
 | **Trang chủ** | https://baotriqr.com/ |
+| **Công cụ Tạo &amp; In Tem QR Khổ A4 (Miễn phí)** | https://baotriqr.com/cong-cu/tao-tem-qr-thiet-bi/ |
+| **Máy tính KPI Bảo Trì MTBF, MTTR, OEE Online** | https://baotriqr.com/cong-cu/tinh-mtbf-mttr-oee/ |
+| **Web Dashboard Quản lý (Xem thử Demo 1 chạm)** | https://baotriqr.com/quan-ly/?demo=1 |
 | **Tải App Android (APK)** | https://baotriqr.com/tai-app/ |
-| **Web Dashboard Quản lý** | https://baotriqr.com/quan-ly/ |
-| **Thư viện Checklist &amp; Hướng dẫn CMMS** | https://baotriqr.com/huong-dan/ |
-| **Bộ mẫu Checklist Excel miễn phí** | https://baotriqr.com/mau-checklist-bao-tri-thiet-bi/ |
-| **Đăng ký Tester CH Play (Tặng Pro)** | https://baotriqr.com/dang-ky-tester/ |
+| **Thư viện 35+ Checklist Thiết Bị &amp; File Excel (.xlsx)** | https://baotriqr.com/huong-dan/ |
+| **Bộ mẫu Checklist Excel tổng hợp** | https://baotriqr.com/mau-checklist-bao-tri-thiet-bi/ |
+| **Đăng ký Tester CH Play (Tặng 1 năm Pro)** | https://baotriqr.com/dang-ky-tester/ |
+| **Giới thiệu &amp; Chính sách xuất hóa đơn VAT** | https://baotriqr.com/gioi-thieu/ |
 | **Chính sách bảo mật** | https://baotriqr.com/privacy-policy/ |
 | **Yêu cầu xóa tài khoản &amp; dữ liệu** | https://baotriqr.com/xoa-tai-khoan/ |
 
