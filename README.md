@@ -74,12 +74,29 @@ Xem ưu đãi 1 năm Xưởng Pro miễn phí cho Tester tại: **[baotriqr.com/
 | **Máy tính KPI Bảo Trì MTBF, MTTR, OEE Online** | https://baotriqr.com/cong-cu/tinh-mtbf-mttr-oee/ |
 | **Web Dashboard Quản lý (Xem thử Demo 1 chạm)** | https://baotriqr.com/quan-ly/?demo=1 |
 | **Tải App Android (APK)** | https://baotriqr.com/tai-app/ |
-| **Thư viện 35+ Checklist Thiết Bị &amp; File Excel (.xlsx)** | https://baotriqr.com/huong-dan/ |
+| **Thư viện 45+ Checklist, Biểu Mẫu ISO &amp; File Excel (.xlsx)** | https://baotriqr.com/huong-dan/ |
 | **Bộ mẫu Checklist Excel tổng hợp** | https://baotriqr.com/mau-checklist-bao-tri-thiet-bi/ |
 | **Đăng ký Tester CH Play (Tặng 1 năm Pro)** | https://baotriqr.com/dang-ky-tester/ |
 | **Giới thiệu &amp; Chính sách xuất hóa đơn VAT** | https://baotriqr.com/gioi-thieu/ |
 | **Chính sách bảo mật** | https://baotriqr.com/privacy-policy/ |
 | **Yêu cầu xóa tài khoản &amp; dữ liệu** | https://baotriqr.com/xoa-tai-khoan/ |
+
+### Kho Biểu Mẫu Bảo Trì Chuẩn ISO 9001 &amp; Tài Nguyên Mới (Tải Excel Miễn Phí)
+
+- **Biểu mẫu &amp; Sổ sách ISO 9001:**
+  - [Mẫu biên bản bàn giao thiết bị (3 mẫu Excel: máy SX, sau sửa chữa, CCDC)](https://baotriqr.com/huong-dan/mau-bien-ban-ban-giao-thiet-bi/)
+  - [Mẫu biên bản kiểm tra tình trạng thiết bị định kỳ](https://baotriqr.com/huong-dan/mau-bien-ban-kiem-tra-thiet-bi/)
+  - [Mẫu sổ giao ca 3 ca &amp; nhật ký vận hành máy](https://baotriqr.com/huong-dan/mau-so-giao-ca-nhat-ky-van-hanh/)
+  - [Mẫu phiếu yêu cầu sửa chữa (Work Order) &amp; nhật ký sửa chữa](https://baotriqr.com/huong-dan/mau-phieu-yeu-cau-sua-chua/)
+  - [Mẫu biên bản nghiệm thu sửa chữa thiết bị (ảnh Trước–Sau &amp; chữ ký điện tử)](https://baotriqr.com/huong-dan/mau-bien-ban-nghiem-thu-sua-chua/)
+  - [Mẫu lý lịch thiết bị máy móc chuẩn ISO 9001](https://baotriqr.com/huong-dan/mau-ly-lich-thiet-bi-may-moc-iso/)
+  - [Mẫu sổ theo dõi vật tư &amp; quản lý phụ tùng bảo trì MRO](https://baotriqr.com/huong-dan/mau-so-theo-doi-vat-tu-phu-tung-bao-tri/)
+- **Mã hóa tài sản &amp; In tem QR bền:**
+  - [Hướng dẫn chọn giấy &amp; in tem mã vạch / QR thiết bị chịu dầu nhiệt](https://baotriqr.com/huong-dan/in-tem-ma-vach-qr-thiet-bi-chiu-dau-nhiet/)
+  - [Cách đặt mã tài sản cố định &amp; mã hóa thiết bị chuẩn ISO](https://baotriqr.com/huong-dan/cach-dat-ma-tai-san-co-dinh-ma-hoa-thiet-bi/)
+- **Ngành dọc mới:**
+  - [Phần mềm quản lý thiết bị y tế, phòng khám &amp; nha khoa (Nghị định 98)](https://baotriqr.com/huong-dan/phan-mem-quan-ly-thiet-bi-y-te-phong-kham/)
+  - [Checklist bảo trì máy may công nghiệp &amp; máy dệt](https://baotriqr.com/huong-dan/checklist-bao-tri-may-may-cong-nghiep/)
 
 ---
 
