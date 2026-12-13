@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/Website-baotriqr.com-0E3A4C" alt="Website baotriqr.com" />
   </a>
   <a href="https://play.google.com/apps/testing/vn.baotriqr.app">
-    <img src="https://img.shields.io/badge/Google%20Play-Closed%20Testing%20v1.1.1-F59E0B?logo=googleplay&logoColor=white" alt="Google Play Closed Testing" />
+    <img src="https://img.shields.io/badge/Google%20Play-Closed%20Testing%20v1.1.2-F59E0B?logo=googleplay&logoColor=white" alt="Google Play Closed Testing" />
   </a>
   <a href="https://baotriqr.com/tai-app/">
     <img src="https://img.shields.io/badge/Android-T%E1%BA%A3i%20APK-16A34A?logo=android&logoColor=white" alt="Tải APK Android" />
@@ -27,12 +27,10 @@
 
 ## Cài đặt &amp; Trải nghiệm
 
-### 1. Cài từ Google Play (Closed Testing — Tặng 1 năm Xưởng Pro)
+### 1. Cài từ Google Play (Closed Testing)
 1. Tham gia nhóm Tester bằng Gmail CH Play: **[groups.google.com/g/baotriqr-testers](https://groups.google.com/g/baotriqr-testers)**
 2. Nhận quyền thử nghiệm: **[play.google.com/apps/testing/vn.baotriqr.app](https://play.google.com/apps/testing/vn.baotriqr.app)** → **Trở thành người thử nghiệm**
 3. Cài đặt trực tiếp trên **[Google Play Store](https://play.google.com/store/apps/details?id=vn.baotriqr.app)**
-
-Xem ưu đãi 1 năm Xưởng Pro miễn phí cho Tester tại: **[baotriqr.com/dang-ky-tester/](https://baotriqr.com/dang-ky-tester/)**
 
 ### 2. Tải trực tiếp file APK chính thức (Offline 100%)
 - Trang tải APK kèm mã kiểm tra SHA-256: **[baotriqr.com/tai-app/](https://baotriqr.com/tai-app/)**
@@ -53,7 +51,7 @@ Xem ưu đãi 1 năm Xưởng Pro miễn phí cho Tester tại: **[baotriqr.com/
 
 ---
 
-## Tính năng nổi bật (v1.1.1)
+## Tính năng nổi bật (v1.1.2)
 
 - **100% Offline-first:** Hoạt động mượt trong xưởng không có Wi-Fi/4G, dữ liệu lưu cục bộ an toàn trên điện thoại.
 - **Quét QR gốc Android có đèn pin:** Quét nhanh trong xưởng thiếu sáng, mở đúng thiết bị &amp; mẫu checklist tương ứng.
