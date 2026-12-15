@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/Website-baotriqr.com-0E3A4C" alt="Website baotriqr.com" />
   </a>
   <a href="https://play.google.com/apps/testing/vn.baotriqr.app">
-    <img src="https://img.shields.io/badge/Google%20Play-Closed%20Testing%20v1.1.2-F59E0B?logo=googleplay&logoColor=white" alt="Google Play Closed Testing" />
+    <img src="https://img.shields.io/badge/Google%20Play-Closed%20Testing%20v1.1.3-F59E0B?logo=googleplay&logoColor=white" alt="Google Play Closed Testing" />
   </a>
   <a href="https://baotriqr.com/tai-app/">
     <img src="https://img.shields.io/badge/Android-T%E1%BA%A3i%20APK-16A34A?logo=android&logoColor=white" alt="Tải APK Android" />
@@ -51,7 +51,7 @@
 
 ---
 
-## Tính năng nổi bật (v1.1.2)
+## Tính năng nổi bật (v1.1.3)
 
 - **100% Offline-first:** Hoạt động mượt trong xưởng không có Wi-Fi/4G, dữ liệu lưu cục bộ an toàn trên điện thoại.
 - **Quét QR gốc Android có đèn pin:** Quét nhanh trong xưởng thiếu sáng, mở đúng thiết bị &amp; mẫu checklist tương ứng.
