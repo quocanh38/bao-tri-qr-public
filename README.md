@@ -12,11 +12,11 @@
   <a href="https://baotriqr.com/">
     <img src="https://img.shields.io/badge/Website-baotriqr.com-0E3A4C" alt="Website baotriqr.com" />
   </a>
-  <a href="https://play.google.com/apps/testing/vn.baotriqr.app">
-    <img src="https://img.shields.io/badge/Google%20Play-Closed%20Testing%20v1.1.3-F59E0B?logo=googleplay&logoColor=white" alt="Google Play Closed Testing" />
+  <a href="https://play.google.com/store/apps/details?id=vn.baotriqr.app">
+    <img src="https://img.shields.io/badge/Google%20Play-v1.2.0-01875F?logo=googleplay&logoColor=white" alt="Bảo Trì QR trên Google Play" />
   </a>
   <a href="https://baotriqr.com/tai-app/">
-    <img src="https://img.shields.io/badge/Android-T%E1%BA%A3i%20APK-16A34A?logo=android&logoColor=white" alt="Tải APK Android" />
+    <img src="https://img.shields.io/badge/Android-APK%20d%E1%BB%B1%20ph%C3%B2ng-6B7280?logo=android&logoColor=white" alt="Tải file APK dự phòng" />
   </a>
 </p>
 
@@ -27,13 +27,11 @@
 
 ## Cài đặt &amp; Trải nghiệm
 
-### 1. Cài từ Google Play (Closed Testing)
-1. Tham gia nhóm Tester bằng Gmail CH Play: **[groups.google.com/g/baotriqr-testers](https://groups.google.com/g/baotriqr-testers)**
-2. Nhận quyền thử nghiệm: **[play.google.com/apps/testing/vn.baotriqr.app](https://play.google.com/apps/testing/vn.baotriqr.app)** → **Trở thành người thử nghiệm**
-3. Cài đặt trực tiếp trên **[Google Play Store](https://play.google.com/store/apps/details?id=vn.baotriqr.app)**
+### 1. Cài từ Google Play (khuyên dùng)
+Bảo Trì QR đã có trên Google Play từ ngày 19/12/2026. Mở **[trang ứng dụng trên Google Play](https://play.google.com/store/apps/details?id=vn.baotriqr.app)** hoặc tìm "Bảo Trì QR" trong CH Play, rồi bấm **Cài đặt**. Bản mới sẽ được cập nhật tự động.
 
-### 2. Tải trực tiếp file APK chính thức (Offline 100%)
-- Trang tải APK kèm mã kiểm tra SHA-256: **[baotriqr.com/tai-app/](https://baotriqr.com/tai-app/)**
+### 2. Tải file APK (dự phòng)
+Dành cho máy không có CH Play hoặc không đăng nhập được tài khoản Google. Trang tải APK kèm mã kiểm tra SHA-256: **[baotriqr.com/tai-app/](https://baotriqr.com/tai-app/)**. Cài bằng APK thì không nhận cập nhật tự động.
 
 ---
 
@@ -51,15 +49,16 @@
 
 ---
 
-## Tính năng nổi bật (v1.1.3)
+## Tính năng nổi bật (v1.2.0)
 
-- **100% Offline-first:** Hoạt động mượt trong xưởng không có Wi-Fi/4G, dữ liệu lưu cục bộ an toàn trên điện thoại.
+- **Offline-first:** Quét QR, kiểm tra, chụp ảnh, xuất PDF và in tem đều chạy được trong xưởng không có Wi-Fi/4G. Dữ liệu lưu cục bộ trên điện thoại; gói miễn phí dùng offline cho tối đa 15 thiết bị.
 - **Quét QR gốc Android có đèn pin:** Quét nhanh trong xưởng thiếu sáng, mở đúng thiết bị &amp; mẫu checklist tương ứng.
 - **Checklist có phiên bản &amp; ngưỡng Min–Max:** Hỗ trợ Đạt/Không đạt, Số đo có ngưỡng cảnh báo đỏ tức thì và Văn bản; tự động sinh mục **Bất thường** khi vượt ngưỡng.
 - **Ảnh đối chứng tự đóng dấu (Watermark):** Tự động đóng dấu `Mã máy | DD/MM/YYYY HH:mm` chống gian lận báo cáo.
 - **In tem QR trực tiếp qua máy in nhiệt Bluetooth (ESC/POS):** Hỗ trợ khổ 58mm/80mm (Xprinter, Rongta, PT-210...), in đơn lẻ hoặc hàng loạt, Wi-Fi/LAN (`IP:9100`) và in PDF khổ A4 (12 tem/trang).
 - **Xuất phiếu PDF tiếng Việt &amp; gửi Zalo 1 chạm:** Kèm chữ ký điện tử (E-Signature) và ảnh đối chứng trước/sau sửa chữa.
-- **Gói Xưởng Pro &amp; Web Dashboard ([baotriqr.com/quan-ly/](https://baotriqr.com/quan-ly/)):** Đồng bộ Cloud đa thiết bị, phân quyền Quản đốc / Kỹ thuật viên, kho vật tư thay thế, phân công sự cố, cảnh báo Telegram và xuất báo cáo Excel (Audit/ISO).
+- **Sao lưu &amp; khôi phục:** Xuất file `.zip` kèm ảnh để chuyển sang máy mới hoặc cất giữ (hoặc `.json` nếu chỉ cần dữ liệu).
+- **Gói Xưởng Pro &amp; Web Dashboard ([baotriqr.com/quan-ly/](https://baotriqr.com/quan-ly/)):** Đồng bộ Cloud đa thiết bị, phân quyền Quản đốc / Kỹ thuật viên, kho vật tư thay thế, phân công sự cố, cảnh báo Telegram và xuất báo cáo Excel (Audit/ISO). Gói Xưởng Pro đăng ký ngay trong app qua Google Play.
 
 ---
 
@@ -71,7 +70,8 @@
 | **Công cụ Tạo &amp; In Tem QR Khổ A4 (Miễn phí)** | https://baotriqr.com/cong-cu/tao-tem-qr-thiet-bi/ |
 | **Máy tính KPI Bảo Trì MTBF, MTTR, OEE Online** | https://baotriqr.com/cong-cu/tinh-mtbf-mttr-oee/ |
 | **Web Dashboard Quản lý (Xem thử Demo 1 chạm)** | https://baotriqr.com/quan-ly/?demo=1 |
-| **Tải App Android (APK)** | https://baotriqr.com/tai-app/ |
+| **Tải App trên Google Play** | https://play.google.com/store/apps/details?id=vn.baotriqr.app |
+| **Tải file APK (dự phòng)** | https://baotriqr.com/tai-app/ |
 | **Hướng dẫn sử dụng App chi tiết** | https://baotriqr.com/huong-dan-su-dung/ |
 | **Thư viện 50+ Checklist, Biểu Mẫu ISO &amp; File Excel (.xlsx)** | https://baotriqr.com/huong-dan/ |
 | **Bộ mẫu Checklist Excel tổng hợp** | https://baotriqr.com/mau-checklist-bao-tri-thiet-bi/ |
