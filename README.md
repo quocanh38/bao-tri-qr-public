@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/Website-baotriqr.com-0E3A4C" alt="Website baotriqr.com" />
   </a>
   <a href="https://play.google.com/store/apps/details?id=vn.baotriqr.app">
-    <img src="https://img.shields.io/badge/Google%20Play-v1.2.0-01875F?logo=googleplay&logoColor=white" alt="Bảo Trì QR trên Google Play" />
+    <img src="https://img.shields.io/badge/Google%20Play-v1.2.3-01875F?logo=googleplay&logoColor=white" alt="Bảo Trì QR trên Google Play" />
   </a>
   <a href="https://baotriqr.com/tai-app/">
     <img src="https://img.shields.io/badge/Android-APK%20d%E1%BB%B1%20ph%C3%B2ng-6B7280?logo=android&logoColor=white" alt="Tải file APK dự phòng" />
@@ -49,9 +49,9 @@ Dành cho máy không có CH Play hoặc không đăng nhập được tài kho�
 
 ---
 
-## Tính năng nổi bật (v1.2.0)
+## Tính năng nổi bật (v1.2.3)
 
-- **Offline-first:** Quét QR, kiểm tra, chụp ảnh, xuất PDF và in tem đều chạy được trong xưởng không có Wi-Fi/4G. Dữ liệu lưu cục bộ trên điện thoại; gói miễn phí dùng offline cho tối đa 15 thiết bị.
+- **Offline-first:** Quét QR, kiểm tra, chụp ảnh, xuất PDF và in tem đều chạy được trong xưởng không có Wi-Fi/4G. Dữ liệu lưu cục bộ trên điện thoại; gói miễn phí dùng offline cho tối đa 5 thiết bị (thiết bị đã tạo trước đó vẫn giữ nguyên).
 - **Quét QR gốc Android có đèn pin:** Quét nhanh trong xưởng thiếu sáng, mở đúng thiết bị &amp; mẫu checklist tương ứng.
 - **Checklist có phiên bản &amp; ngưỡng Min–Max:** Hỗ trợ Đạt/Không đạt, Số đo có ngưỡng cảnh báo đỏ tức thì và Văn bản; tự động sinh mục **Bất thường** khi vượt ngưỡng.
 - **Ảnh đối chứng tự đóng dấu (Watermark):** Tự động đóng dấu `Mã máy | DD/MM/YYYY HH:mm` chống gian lận báo cáo.
