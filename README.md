@@ -58,7 +58,7 @@ Dành cho máy không có CH Play hoặc không đăng nhập được tài kho�
 - **In tem QR trực tiếp qua máy in nhiệt Bluetooth (ESC/POS):** Hỗ trợ khổ 58mm/80mm (Xprinter, Rongta, PT-210...), in đơn lẻ hoặc hàng loạt, Wi-Fi/LAN (`IP:9100`) và in PDF khổ A4 (12 tem/trang).
 - **Xuất phiếu PDF tiếng Việt &amp; gửi Zalo 1 chạm:** Kèm chữ ký điện tử (E-Signature) và ảnh đối chứng trước/sau sửa chữa.
 - **Sao lưu &amp; khôi phục:** Xuất file `.zip` kèm ảnh để chuyển sang máy mới hoặc cất giữ (hoặc `.json` nếu chỉ cần dữ liệu).
-- **Gói Xưởng Pro &amp; Web Dashboard ([baotriqr.com/quan-ly/](https://baotriqr.com/quan-ly/)):** Đồng bộ Cloud đa thiết bị, phân quyền Quản đốc / Kỹ thuật viên, kho vật tư thay thế, phân công sự cố, cảnh báo Telegram và xuất báo cáo Excel (Audit/ISO). Gói Xưởng Pro đăng ký ngay trong app qua Google Play.
+- **Gói Pro &amp; Web Dashboard ([baotriqr.com/quan-ly/](https://baotriqr.com/quan-ly/)):** Đồng bộ Cloud đa thiết bị (tối đa 10 thành viên, gồm Chủ &amp; Quản lý), phân quyền Chủ / Quản lý / Kỹ thuật viên, kho vật tư thay thế, phân công sự cố, cảnh báo Telegram và xuất báo cáo Excel (Audit/ISO). Gói Pro đăng ký ngay trong app qua Google Play (hiện chưa hỗ trợ đội trên 10 người).
 
 ---
 
