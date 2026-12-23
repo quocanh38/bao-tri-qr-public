@@ -20,6 +20,8 @@
   </a>
 </p>
 
+**[Xem video 1 phút trên YouTube](https://www.youtube.com/shorts/XbJemrktlDo)** (không tiếng, có phụ đề): kiểm tra một máy, từ mở hồ sơ đến phiếu PDF. Dữ liệu và ảnh minh họa.
+
 > Đây là trang thông tin công khai, hỗ trợ kỹ thuật &amp; góp ý (Issues) chính thức của **Bảo Trì QR**.  
 > Trang chủ &amp; tài liệu hướng dẫn đầy đủ: **[https://baotriqr.com](https://baotriqr.com/)**
 
