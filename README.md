@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/Website-baotriqr.com-0E3A4C" alt="Website baotriqr.com" />
   </a>
   <a href="https://play.google.com/store/apps/details?id=vn.baotriqr.app">
-    <img src="https://img.shields.io/badge/Google%20Play-v1.2.3-01875F?logo=googleplay&logoColor=white" alt="Bảo Trì QR trên Google Play" />
+    <img src="https://img.shields.io/badge/Google%20Play-v1.2.5-01875F?logo=googleplay&logoColor=white" alt="Bảo Trì QR trên Google Play" />
   </a>
   <a href="https://baotriqr.com/tai-app/">
     <img src="https://img.shields.io/badge/Android-APK%20d%E1%BB%B1%20ph%C3%B2ng-6B7280?logo=android&logoColor=white" alt="Tải file APK dự phòng" />
@@ -51,7 +51,7 @@ Dành cho máy không có CH Play hoặc không đăng nhập được tài kho�
 
 ---
 
-## Tính năng nổi bật (v1.2.3)
+## Tính năng nổi bật (v1.2.5)
 
 - **Offline-first:** Quét QR, kiểm tra, chụp ảnh, xuất PDF và in tem đều chạy được trong xưởng không có Wi-Fi/4G. Dữ liệu lưu cục bộ trên điện thoại; gói miễn phí dùng offline cho tối đa 5 thiết bị (thiết bị đã tạo trước đó vẫn giữ nguyên).
 - **Quét QR gốc Android có đèn pin:** Quét nhanh trong xưởng thiếu sáng, mở đúng thiết bị &amp; mẫu checklist tương ứng.
@@ -69,6 +69,7 @@ Dành cho máy không có CH Play hoặc không đăng nhập được tài kho�
 | Mục | Liên kết |
 | :--- | :--- |
 | **Trang chủ** | https://baotriqr.com/ |
+| **Bảng giá (Miễn phí &amp; Pro)** | https://baotriqr.com/bang-gia/ |
 | **Công cụ Tạo &amp; In Tem QR Khổ A4 (Miễn phí)** | https://baotriqr.com/cong-cu/tao-tem-qr-thiet-bi/ |
 | **Máy tính KPI Bảo Trì MTBF, MTTR, OEE Online** | https://baotriqr.com/cong-cu/tinh-mtbf-mttr-oee/ |
 | **Web Dashboard Quản lý (Xem thử Demo 1 chạm)** | https://baotriqr.com/quan-ly/?demo=1 |
@@ -77,7 +78,7 @@ Dành cho máy không có CH Play hoặc không đăng nhập được tài kho�
 | **Hướng dẫn sử dụng App chi tiết** | https://baotriqr.com/huong-dan-su-dung/ |
 | **Thư viện 50+ Checklist, Biểu Mẫu ISO &amp; File Excel (.xlsx)** | https://baotriqr.com/huong-dan/ |
 | **Bộ mẫu Checklist Excel tổng hợp** | https://baotriqr.com/mau-checklist-bao-tri-thiet-bi/ |
-| **Giới thiệu &amp; Chính sách xuất hóa đơn VAT** | https://baotriqr.com/gioi-thieu/ |
+| **Giới thiệu – Tác giả, Sứ mệnh &amp; Thanh toán** | https://baotriqr.com/gioi-thieu/ |
 | **Chính sách bảo mật** | https://baotriqr.com/privacy-policy/ |
 | **Yêu cầu xóa tài khoản &amp; dữ liệu** | https://baotriqr.com/xoa-tai-khoan/ |
 
@@ -109,5 +110,5 @@ Dành cho máy không có CH Play hoặc không đăng nhập được tài kho�
 ## Báo lỗi, Góp ý &amp; Hỗ trợ
 
 - **Báo lỗi / Đề xuất tính năng:** Mở trực tiếp một [GitHub Issue tại đây](https://github.com/quocanh38/bao-tri-qr-public/issues).
-- **Zalo hỗ trợ trực tiếp tác giả (Nguyễn Quốc Anh):** [0937 788 898](https://zalo.me/0937788898)
-- **LinkedIn:** [linkedin.com/in/quocanh38](https://www.linkedin.com/in/quocanh38)
+- **Hỗ trợ trực tiếp qua Facebook:** [Trang Facebook Bảo Trì QR](https://www.facebook.com/baotriqr) ([Nhắn tin Messenger](https://m.me/baotriqr))
+- **LinkedIn tác giả:** [linkedin.com/in/quocanh38](https://www.linkedin.com/in/quocanh38)
